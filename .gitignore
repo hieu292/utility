@@ -54,6 +54,9 @@ alembic/versions/*.pyc
 *.log
 logs/
 
+# Scanner state
+.junk_cleanup_candidates.json
+
 # Database
 *.db
 *.sqlite

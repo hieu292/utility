@@ -1,0 +1,4 @@
+interface:
+  display_name: "Selective Junk Cleanup"
+  short_description: "Choose scanner cleanup items before deletion"
+  default_prompt: "Use $selective-junk-cleanup to scan for removable junk and let me choose what to delete."
